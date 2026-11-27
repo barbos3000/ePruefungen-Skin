@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<template xmlns="http://www.w3.org" version="$Id$" name="ePruefungen Skin">
-    <style id="LUH-Style" name="LUH Style" image_directory="images"/>
+<template xmlns="http://www.w3.org" version="$Id$" name="ePrüfungen Skin">
+    <style id="epruefungen-style" name="ePrüfungen Style" image_directory="images"/>
 </template>
 
 
