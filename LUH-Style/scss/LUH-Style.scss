@@ -32,7 +32,7 @@ $background-images-path: "#{$base-path}/assets/images/";
   // public/Customizing/skin/<skin>/<style>/, where it points into the skin folder
   // and 404s — most visibly the Explorer tree icons (nav/jstree.svg).
   $il-background-images-path: $background-images-path,
-  $il-mainbar-btn-bg-color: color.adjust(#00509b, $lightness: -10%),
+  $il-mainbar-btn-bg-color: color.adjust(#00694d, $lightness: -5%), // ePrüfungen in LUH-Dunkelgrün
   $il-footer-bg-color: #cccccc,
   $il-standard-page-header-bg-color: #f7f7f7
 );
