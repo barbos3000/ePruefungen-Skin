@@ -32,7 +32,18 @@ $background-images-path: "#{$base-path}/assets/images/";
   // public/Customizing/skin/<skin>/<style>/, where it points into the skin folder
   // and 404s — most visibly the Explorer tree icons (nav/jstree.svg).
   $il-background-images-path: $background-images-path,
-  $il-mainbar-btn-bg-color: color.adjust(#00694d, $lightness: -5%), // ePrüfungen in LUH-Dunkelgrün
+  // ePrüfungen main bar: beige with black labels and icons, so the exam system cannot be
+  // mistaken for the LUH-ILIAS (dark blue bar). Values mirror settings/_colors.scss
+  // ($epr-mainbar-*); delos is configured before that module is loaded.
+  $il-mainbar-btn-bg-color: #f2e8d5,
+  $il-mainbar-btn-color: #000000,
+  $il-mainbar-btn-icon-filter: brightness(0),
+  $il-mainbar-btn-color-hover: #003668,
+  $il-mainbar-btn-bg-color-hover: #ffffff,
+  $il-mainbar-btn-hover-icon-filter: brightness(0),
+  $il-mainbar-btn-color-engaged: #000000,
+  $il-mainbar-btn-bg-color-engaged: #ffffff,
+  $il-mainbar-btn-engaged-icon-filter: brightness(0),
   $il-footer-bg-color: #cccccc,
   $il-standard-page-header-bg-color: #f7f7f7
 );
@@ -43,6 +54,7 @@ $background-images-path: "#{$base-path}/assets/images/";
 @use "components/breadcrumb";
 @use "components/maincontrols";
 @use "settings/mainbar";
+@use "components/epruefung";
 
 // Custom styling
 

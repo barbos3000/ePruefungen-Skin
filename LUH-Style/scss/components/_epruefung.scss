@@ -1,0 +1,17 @@
+// --------------------------------------------
+// _epruefung.scss
+// Marks every page as the E-Prüfungs-ILIAS, so students do not confuse it with the
+// LUH-ILIAS. Besides the beige main bar (LUH-Style.scss) and the login card heading
+// (tpl.login.html), a beige stripe in the main bar colour runs along the top of the
+// header at every width. Static only: nothing moves or blinks during an exam.
+// --------------------------------------------
+@use "../settings/colors" as *;
+
+$epr-stripe-height: 4px;
+
+// .header-inner has a fixed height; border-box keeps the stripe inside it, so the page
+// layout below does not shift.
+.header-inner {
+    box-sizing: border-box;
+    border-top: $epr-stripe-height solid $epr-mainbar-bg;
+}

@@ -7,3 +7,6 @@ LUH-Style/scss/*.compiled.scss
 # are compiled with --no-source-map, and a map's "sources" are absolute build-host
 # paths that leak the local layout and are meaningless on the server.
 LUH-Style/LUH-Style.css.map
+
+# Editor/agent state, never part of the skin
+.cursor/
