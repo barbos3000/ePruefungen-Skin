@@ -15,3 +15,13 @@ $epr-stripe-height: 4px;
     box-sizing: border-box;
     border-top: $epr-stripe-height solid $epr-mainbar-bg;
 }
+
+// Separator lines between the main bar buttons: black, to match the black labels and
+// icons on the beige bar (feedback 2026-12-08). Only the colour changes; width and style
+// stay delos's. :focus-visible rules are more specific and keep their focus border.
+.il-mainbar-triggers {
+    .btn-bulky,
+    .il-link.link-bulky {
+        border-bottom-color: $epr-mainbar-text;
+    }
+}
