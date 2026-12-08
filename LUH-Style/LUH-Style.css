@@ -22343,6 +22343,11 @@ div.index_main nav {
   border-top: 4px solid #f2e8d5;
 }
 
+.il-mainbar-triggers .btn-bulky,
+.il-mainbar-triggers .il-link.link-bulky {
+  border-bottom-color: #000000;
+}
+
 .il-logo img {
   width: 40px;
 }
